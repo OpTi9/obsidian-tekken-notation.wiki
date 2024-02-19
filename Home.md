@@ -1,6 +1,6 @@
 # Rules
 - Separate inputs using `,`
-- Name should be at the begginning and with double quotes `"name"`
+- Name should be at the beginning and with double quotes `"name"`
 - Info text should be at the end and with double quotes `"info text etc"`
 - Custom text inputs do not need quotes: `1+2,crouch,2`
 # Inputs:
