@@ -37,5 +37,6 @@
 
 ## Misc
 - Next move in combo: `-`
+For inputs in quick succession:
 - Opening bracket: `[`
 - Closing bracket: `]`
