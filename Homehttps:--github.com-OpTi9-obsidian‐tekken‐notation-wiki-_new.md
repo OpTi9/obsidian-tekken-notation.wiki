@@ -41,3 +41,4 @@
 ## For inputs in quick succession:
 - Opening bracket: `[`
 - Closing bracket: `]`
+- or just `~`
